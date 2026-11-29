@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="clear-day">
+    <main class="app">
+        <form id="searchForm" class="search" autocomplete="off">
+            <input type="text" id="cityInput" placeholder="Search for a city" aria-label="City name" required>
+
+            <button type="submit" class="btn">Search</button>
+
+            <button type="button" id="locateBtn" class="btn btn-ghost" title="Use my location" aria-label="Use my location">📍</button>
+
+        </form>
+        <p id="message" class="message" role="status">Search for a city to see its weather.</p>
+        <section id="weather" class="weather">
+            <div class="top">
+                <div>
+                    <h1 id="city">City</h1>
+                    <p id="description" class="description">Condition</p>
+
+                </div>
+                <button id="unitBtn" class="unit" aria-label="Switch between Celsius and Farhenheit" >°C</button>
+            </div>
+            <div class="current">
+                <span id="icon" class="icon" aria-hidden="true">☀️</span>
+                <span id="temp" class="temp">--</span>
+            </div>
+            <ul class="details">
+                <li><span>🌡️</span><small>Feels like</small><b id="feels">--</b></li>
+                <li><span>💧</span><small>Humidity</small><b id="humidity">--</b></li>
+                <li><span>💨</span><small>Wind</small><b id="wind">--</b></li>
+             
+            </ul>
+            <h2 class="forecast-title">Next 5 days</h2>
+            <ul id="forecast" class="forecast"></ul>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
+
